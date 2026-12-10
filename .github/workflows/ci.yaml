@@ -22,4 +22,4 @@ jobs :
       - name : Install Dependencies
         uses : npm ci
       - name : Run the Tests
-        uses : npm test
+        uses : npm test-
